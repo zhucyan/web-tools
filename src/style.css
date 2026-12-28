@@ -1,0 +1,64 @@
+:root {
+  --bg: #f5f7fb;
+  --surface: white;
+  --subtle: #fafbfd;
+  --line: #e1e6ef;
+  --text: #192339;
+  --muted: #626f85;
+  --accent: #345ee9;
+  --tint: #e4ebff;
+  --ok: #07835e;
+  --danger: #c33939;
+}
+html.dark {
+  color-scheme: dark;
+  --bg: #111520;
+  --surface: #1b2130;
+  --subtle: #1f2636;
+  --line: #303a50;
+  --text: #e6ecfa;
+  --muted: #a4b0c7;
+  --accent: #92acff;
+  --tint: #24345d;
+  --ok: #68dbb0;
+  --danger: #ff9292;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, "Microsoft YaHei", sans-serif }
+.layout { display: flex; min-height: 100dvh }
+.shell { flex: 1; min-width: 0; max-width: 1360px; margin: 0 auto; padding-inline: clamp(24px, 3vw, 48px); container-type: inline-size }
+a { text-decoration: none; color: inherit }
+@media (max-width: 1023px) {
+  .layout { display: block }
+  .shell { padding-inline: 5% }
+}
+button { font: inherit; cursor: pointer; background: none; padding: 0; color: var(--muted); border: 0 }
+button:disabled { opacity: .5; cursor: default }
+button:enabled:hover { color: var(--accent) }
+.heading { margin: 40px 0 26px }
+.badge { display: grid; place-items: center; flex: none; width: 54px; height: 54px; background: var(--tint); color: var(--accent); border-radius: 15px }
+h1 { font-size: 26px; margin: 0 }
+p { margin: 2px 0 0; color: var(--muted) }
+.toolbar { margin-bottom: 16px }
+.editors section { min-width: 0; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); overflow: hidden; box-shadow: 0 3px 10px #14295605 }
+.bar, .status { padding: 0 18px; background: var(--subtle) }
+.bar { height: 52px; border-bottom: 1px solid var(--line) }
+.bar strong { font-size: 15px }
+.bar button, .status span { display: flex; align-items: center; gap: 6px; font-size: 13px }
+section svg { width: 15px; height: 15px }
+.editors textarea {
+  display: block; width: 100%; height: clamp(340px, 100dvh - 418px, 780px);
+  padding: 20px; resize: none; border: none; color: inherit; background: transparent;
+  font: 15px/1.8 Consolas, monospace; overflow-wrap: anywhere;
+}
+.editors textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.status { height: 38px; line-height: 38px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px }
+.success { color: var(--ok) }
+.error { color: var(--danger) }
+footer { padding: 24px 0; color: var(--muted); font-size: 13px }
+@media (max-width: 767px) {
+  .heading { margin: 22px 0 }
+  h1 { font-size: 21px }
+  .editors textarea { height: 220px; font-size: 16px }
+  .toolbar { gap: 5px }
+}
