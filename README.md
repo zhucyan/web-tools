@@ -2,6 +2,24 @@
 
 Vue 3、TypeScript、Vite、Naive UI、UnoCSS、Pinia、VueUse 和 Vue Router 构建的纯前端工具箱。输入仅在页面内存中处理，切换工具后会重置。
 
+## 📚 在线使用
+
+[web-tools在线地址](https://zhucyan.github.io/web-tools/#/)
+
+**包含工具**
+- JSON格式化
+- 代码编辑器
+- 文本对比
+- JSON转TypeScript
+- 图片转base64
+- Base64编码
+- URL编码转换
+- 图片压缩
+- UUID生成器
+- 身份证号码生成器
+- 二维码生成器
+- 颜色转换
+
 ## 开发和部署
 
 推荐 Node.js 22.12+ 和 pnpm 10。运行 `pnpm install` 安装依赖，`pnpm dev` 启动开发服务器。运行 `pnpm build` 做类型检查并构建，`pnpm preview` 预览产物。将 dist 目录内容部署到静态站点即可。Hash 路由无需配置服务器回退。
